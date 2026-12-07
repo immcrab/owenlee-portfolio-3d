@@ -1,6 +1,6 @@
 {
   "owner": "immcrab",
-  "generatedAt": "2026-11-30T21:48:00.913Z",
+  "generatedAt": "2026-12-07T22:17:34.112Z",
   "generatedBy": "fallback (no MISTRAL_API_KEY set)",
   "repos": [
     {
@@ -164,23 +164,6 @@
       "pushedAt": "2025-12-14T02:21:50Z"
     },
     {
-      "id": "immcrab/owensgames",
-      "name": "owensgames",
-      "fullName": "immcrab/owensgames",
-      "url": "https://github.com/immcrab/owensgames",
-      "homepage": null,
-      "description": "owen's game site fr fr",
-      "aiSummary": "owen's game site fr fr",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 2,
-      "size": 246425,
-      "createdAt": "2025-12-05T02:10:31Z",
-      "updatedAt": "2025-12-05T03:04:07Z",
-      "pushedAt": "2025-12-05T03:04:03Z"
-    },
-    {
       "id": "immcrab/GorillaRPC",
       "name": "GorillaRPC",
       "fullName": "immcrab/GorillaRPC",
@@ -249,21 +232,55 @@
       "pushedAt": "2025-09-20T01:14:20Z"
     },
     {
-      "id": "immcrab/pinehurst-proxy",
-      "name": "pinehurst-proxy",
-      "fullName": "immcrab/pinehurst-proxy",
-      "url": "https://github.com/immcrab/pinehurst-proxy",
+      "id": "immcrab/MonoReborn",
+      "name": "MonoReborn",
+      "fullName": "immcrab/MonoReborn",
+      "url": "https://github.com/immcrab/MonoReborn",
       "homepage": null,
-      "description": "A web proxy that runs on a Cloudflare Worker.",
-      "aiSummary": "A web proxy that runs on a Cloudflare Worker.",
-      "language": "JavaScript",
+      "description": "MonoSandbox fixed to work in the newest gorilla tag versions ",
+      "aiSummary": "MonoSandbox fixed to work in the newest gorilla tag versions ",
+      "language": "C#",
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 13,
-      "createdAt": "2026-11-30T17:16:59Z",
-      "updatedAt": "2026-11-30T17:23:52Z",
-      "pushedAt": "2026-11-30T17:23:48Z"
+      "size": 4029,
+      "createdAt": "2026-12-06T01:36:40Z",
+      "updatedAt": "2026-12-06T02:35:07Z",
+      "pushedAt": "2026-12-06T02:35:03Z"
+    },
+    {
+      "id": "immcrab/VibeCoderOrNot",
+      "name": "VibeCoderOrNot",
+      "fullName": "immcrab/VibeCoderOrNot",
+      "url": "https://github.com/immcrab/VibeCoderOrNot",
+      "homepage": null,
+      "description": "Estimate how much AI was used to write a GitHub repo or account",
+      "aiSummary": "Estimate how much AI was used to write a GitHub repo or account",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 109,
+      "createdAt": "2026-12-06T03:24:48Z",
+      "updatedAt": "2026-12-06T03:27:20Z",
+      "pushedAt": "2026-12-06T05:00:18Z"
+    },
+    {
+      "id": "immcrab/CityView",
+      "name": "CityView",
+      "fullName": "immcrab/CityView",
+      "url": "https://github.com/immcrab/CityView",
+      "homepage": null,
+      "description": "A Gorilla Tag mod that replaces the regular city on the outside of the glass with the Metropolis map",
+      "aiSummary": "A Gorilla Tag mod that replaces the regular city on the outside of the glass with the Metropolis map",
+      "language": "C#",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 820,
+      "createdAt": "2026-12-04T04:27:37Z",
+      "updatedAt": "2026-12-04T04:28:13Z",
+      "pushedAt": "2026-12-04T04:30:17Z"
     },
     {
       "id": "immcrab/SelfTrackler",
@@ -379,10 +396,10 @@
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 60,
+      "size": 62,
       "createdAt": "2026-07-24T00:48:51Z",
       "updatedAt": "2026-11-09T19:20:58Z",
-      "pushedAt": "2026-11-23T20:43:27Z"
+      "pushedAt": "2026-11-30T21:48:03Z"
     },
     {
       "id": "immcrab/TikTokBubbles-site",
@@ -502,23 +519,6 @@
       "createdAt": "2026-07-25T20:10:31Z",
       "updatedAt": "2026-07-25T20:11:55Z",
       "pushedAt": "2026-07-25T20:11:52Z"
-    },
-    {
-      "id": "immcrab/bottle-flip-game",
-      "name": "bottle-flip-game",
-      "fullName": "immcrab/bottle-flip-game",
-      "url": "https://github.com/immcrab/bottle-flip-game",
-      "homepage": null,
-      "description": "A bottle flipping game with multiple maps and levels",
-      "aiSummary": "A bottle flipping game with multiple maps and levels",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 4,
-      "createdAt": "2026-07-25T19:56:16Z",
-      "updatedAt": "2026-07-25T19:56:52Z",
-      "pushedAt": "2026-07-25T19:56:49Z"
     }
   ]
 }
