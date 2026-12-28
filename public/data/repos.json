@@ -1,6 +1,6 @@
 {
   "owner": "immcrab",
-  "generatedAt": "2026-12-21T18:22:44.469Z",
+  "generatedAt": "2026-12-28T19:35:51.288Z",
   "generatedBy": "fallback (no MISTRAL_API_KEY set)",
   "repos": [
     {
@@ -77,6 +77,23 @@
       "createdAt": "2026-09-12T00:03:51Z",
       "updatedAt": "2026-09-12T00:49:59Z",
       "pushedAt": "2026-09-12T00:47:50Z"
+    },
+    {
+      "id": "immcrab/PlayerDB",
+      "name": "PlayerDB",
+      "fullName": "immcrab/PlayerDB",
+      "url": "https://github.com/immcrab/PlayerDB",
+      "homepage": "https://playerdb.imcrabfr.workers.dev",
+      "description": "Community database of Gorilla Tag player IDs and usernames",
+      "aiSummary": "Community database of Gorilla Tag player IDs and usernames",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 3841,
+      "createdAt": "2026-12-23T08:31:56Z",
+      "updatedAt": "2026-12-23T08:32:05Z",
+      "pushedAt": "2026-12-27T23:45:33Z"
     },
     {
       "id": "immcrab/specter-games",
@@ -501,24 +518,7 @@
       "size": 65,
       "createdAt": "2026-07-24T00:48:51Z",
       "updatedAt": "2026-11-09T19:20:58Z",
-      "pushedAt": "2026-12-15T05:52:53Z"
-    },
-    {
-      "id": "immcrab/TikTokBubbles-site",
-      "name": "TikTokBubbles-site",
-      "fullName": "immcrab/TikTokBubbles-site",
-      "url": "https://github.com/immcrab/TikTokBubbles-site",
-      "homepage": null,
-      "description": "Website for the TikTokBubbles Gorilla Tag mod",
-      "aiSummary": "Website for the TikTokBubbles Gorilla Tag mod",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "size": 178,
-      "createdAt": "2026-11-03T00:40:26Z",
-      "updatedAt": "2026-11-03T00:59:22Z",
-      "pushedAt": "2026-11-03T00:59:18Z"
+      "pushedAt": "2026-12-21T18:22:45Z"
     }
   ]
 }
